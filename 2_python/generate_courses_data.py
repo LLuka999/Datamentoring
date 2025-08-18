@@ -1,16 +1,16 @@
 import psycopg2
 from random import randrange
 
-DB_NAME = "school"
-DB_USER = "postgres"
+_coolllll = "school"
+_sympaaaaa = "postgres"
 DB_PASS = ""
 DB_HOST = "localhost"
 DB_PORT = 5432
 
 # creation d'une connexion
 
-conn = psycopg2.connect(database=DB_NAME,
-                        user=DB_USER,
+conn = psycopg2.connect(database=_coolllll,
+                        user=_sympaaaaa,
                         password=DB_PASS,
                         host=DB_HOST,
                         port=DB_PORT)
